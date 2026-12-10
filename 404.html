@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Infusion</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;family=Montserrat:wght@500;600&amp;display=swap" rel="stylesheet">
+<script>
+  // Works both on username.github.io/repo-name/ and on the custom domain.
+  var BASE = /github\.io$/.test(location.hostname) ? '/' + location.pathname.split('/')[1] + '/' : '/';
+  // Old pennstateinfusion.org addresses -> new pages
+  var OLD = { 'team': 'board/', 'commitee': 'committee/', 'committee': 'committee/', 'sponsorship': 'sponsorship/',
+              'newphilanthropy': 'philanthropy/saiva/', 'history': 'history/', 'lineup': 'lineup/', 'applications': 'applications/' };
+  var rest = location.pathname.slice(BASE.length).split('/')[0].toLowerCase();
+  if (OLD[rest] && location.pathname.slice(BASE.length).replace(/\/(index\.html)?$/, '').toLowerCase() === rest) {
+    location.replace(BASE + OLD[rest]);
+  }
+</script>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse 70% 50% at 50% 30%,rgba(61,106,193,.45),transparent 70%),#05102D;color:#FFF7E3;font-family:Montserrat,sans-serif;padding:24px;box-sizing:border-box}
+  h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(48px,8vw,96px);margin:0 0 12px;color:#fff}
+  em{color:#DFCBA7}
+  p{margin:0 0 32px;color:rgba(255,247,227,.8);font-size:17px}
+  a{display:inline-flex;align-items:center;min-height:52px;padding:0 32px;background:#CDB178;color:#05102D;text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;border-radius:2px}
+</style>
+</head>
+<body>
+<main>
+<p style="font-size:12px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:#CDB178;margin-bottom:18px">Error 404</p>
+<h1>This page <em>left the stage.</em></h1>
+<p>The page you're looking for doesn't exist or has moved.</p>
+<a id="home" href="/">Back to home</a>
+</main>
+<script>document.getElementById('home').href = BASE;</script>
+</body>
+</html>
