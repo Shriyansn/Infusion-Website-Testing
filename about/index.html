@@ -15,6 +15,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=Montserrat:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Outfit:wght@400;500;600;700&amp;family=Inter+Tight:wght@400;500;600;700&amp;family=Archivo:wdth,wght@62..125,500..800&amp;display=swap" rel="stylesheet">
 <style>
+.mqf{position:relative;display:block;padding:13px;border-radius:12px;border:1px solid rgba(205,177,120,.7);background:radial-gradient(circle,#FFF3CF 0 2.6px,rgba(223,203,167,.45) 3.4px,transparent 4.8px) 0 0/20px 20px,radial-gradient(circle,rgba(205,177,120,.35) 0 2.2px,transparent 3px) 10px 10px/20px 20px,#0A1638;box-shadow:0 0 0 4px rgba(5,16,45,.9),0 0 0 5px rgba(205,177,120,.45),0 0 40px rgba(205,177,120,.2);transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s;animation:bulbs 1.4s steps(1) infinite}
+.mqf:hover{transform:translateY(-4px);box-shadow:0 0 0 4px rgba(5,16,45,.9),0 0 0 5px rgba(205,177,120,.7),0 0 60px rgba(205,177,120,.38);color:#FFF7E3}
+.mqf:hover .ar{transform:translateX(6px)}.mqf .ar{transition:transform .2s}
+.mqi{display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:220px;height:100%;box-sizing:border-box;padding:30px 32px;border:1px solid rgba(205,177,120,.65);border-radius:5px;background:linear-gradient(160deg,#13245A,#0B1638)}
+@keyframes bulbs{50%{background-position:10px 10px,0 0,0 0}}
+@media (prefers-reduced-motion:reduce){.mqf{animation:none}}
 .tix{position:relative;border-radius:6px;transition:transform .3s cubic-bezier(.22,1,.36,1),filter .3s;-webkit-mask:radial-gradient(circle 16px at calc(100% - 119px) 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle 16px at calc(100% - 119px) 100%,#0000 97%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 16px at calc(100% - 119px) 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle 16px at calc(100% - 119px) 100%,#0000 97%,#000) bottom/100% 51% no-repeat}
 .tix:hover{transform:translateY(-4px) rotate(-.5deg);filter:brightness(1.12);color:#FFF7E3}.tix:hover .ar{transform:translateX(6px)}.tix .ar{transition:transform .2s}
 @media (max-width:560px){.tix>:first-child{padding:26px 22px!important}.tix>:last-child{flex-basis:72px!important}.tix{-webkit-mask:radial-gradient(circle 14px at calc(100% - 73px) 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle 14px at calc(100% - 73px) 100%,#0000 97%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 14px at calc(100% - 73px) 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle 14px at calc(100% - 73px) 100%,#0000 97%,#000) bottom/100% 51% no-repeat}}
@@ -64,33 +70,21 @@
 </div>
 </section>
 
-<section aria-label="This season" style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px) clamp(56px, 6vw, 80px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 28px;">
-<a class="tix rv" href="../lineup/" style="display: flex; min-height: 220px; background: linear-gradient(120deg, rgba(42,70,139,0.85), rgba(26,36,68,0.9)); color: #FFF7E3;">
-<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 34px 36px;">
-<span style="display: flex; flex-direction: column; gap: 10px;">
-<span style="font-size: 11px; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: #CDB178;">Infusion 2027 · Eisenhower</span>
-<span style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(34px, 3.4vw, 46px); line-height: 1.02; color: #FFFFFF;">The lineup</span>
-<span style="font-size: 15px; line-height: 1.6; color: rgba(255,247,227,0.78);">Meet the ten teams competing on February 6.</span>
-</span>
-<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #CDB178;">See the teams <span class="ar" style="display: inline-block;">→</span></span>
-</span>
-<span aria-hidden="true" style="flex: 0 0 118px; border-left: 2px dashed rgba(205,177,120,0.55); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 20px 8px;">
-<span style="font-size: 10px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(255,247,227,0.6); writing-mode: vertical-rl; transform: rotate(180deg);">Admit one</span>
-<span style="font-family: 'Cormorant Garamond', serif; font-size: 34px; line-height: 1; color: #DFCBA7;">10</span>
+<section aria-label="This season" style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px) clamp(56px, 6vw, 80px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 32px;">
+<a class="mqf rv" href="../lineup/" style="color: #FFF7E3;">
+<span class="mqi">
+<span style="font-size: 11px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB178;">Now showing · Feb 6 · Eisenhower</span>
+<span style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(40px, 4vw, 56px); line-height: 1; color: #FFFFFF;">The lineup</span>
+<span style="display: flex; align-items: center; gap: 18px; flex-wrap: wrap; padding: 6px 0;"><img src="../assets/img/teams/broad-street-baadshahz.png" alt="Broad Street Baadshahz" style="height: 46px; width: auto; display: block;"><img src="../assets/img/teams/gt-qurbani.png" alt="GT Qurbani" style="height: 46px; width: auto; display: block;"><img src="../assets/img/teams/maryland-manzar.png" alt="Maryland Manzar" style="height: 46px; width: auto; display: block;"><img src="../assets/img/teams/nyu-dillagi.png" alt="NYU Dillagi" style="height: 46px; width: auto; display: block;"><img src="../assets/img/teams/purdue-chaiyya.png" alt="Purdue Chaiyya" style="height: 46px; width: auto; display: block;"><span style="display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(205,177,120,0.6); font-size: 13px; font-weight: 600; color: #DFCBA7;">+5</span></span>
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #CDB178;">See all ten teams <span class="ar" style="display: inline-block;">→</span></span>
 </span>
 </a>
-<a class="tix rv" href="../psbdc/" style="display: flex; min-height: 220px; background: linear-gradient(120deg, rgba(184,147,67,0.38), rgba(26,36,68,0.92)); color: #FFF7E3;">
-<span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 34px 36px;">
-<span style="display: flex; flex-direction: column; gap: 10px;">
-<span style="font-size: 11px; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: #CDB178;">At The State Theatre</span>
-<span style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(34px, 3.4vw, 46px); line-height: 1.02; color: #FFFFFF;">Penn State's Best Dance Crew</span>
-<span style="font-size: 15px; line-height: 1.6; color: rgba(255,247,227,0.78);">Our annual intra-collegiate competition for Penn State teams.</span>
-</span>
+<a class="mqf rv" href="../psbdc/" style="color: #FFF7E3;">
+<span class="mqi">
+<span style="font-size: 11px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: #CDB178;">Live at The State Theatre</span>
+<span aria-hidden="true" style="display: flex; gap: 8px; padding: 4px 0;"><span style="display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 56px; background: #FFF7E3; color: #05102D; border-radius: 3px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 28px; transform: rotate(-2deg); box-shadow: 0 2px 0 rgba(0,0,0,0.35);">P</span><span style="display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 56px; background: #FFF7E3; color: #05102D; border-radius: 3px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 28px; transform: rotate(1.5deg); box-shadow: 0 2px 0 rgba(0,0,0,0.35);">S</span><span style="display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 56px; background: #FFF7E3; color: #05102D; border-radius: 3px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 28px; transform: rotate(-1deg); box-shadow: 0 2px 0 rgba(0,0,0,0.35);">B</span><span style="display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 56px; background: #FFF7E3; color: #05102D; border-radius: 3px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 28px; transform: rotate(2deg); box-shadow: 0 2px 0 rgba(0,0,0,0.35);">D</span><span style="display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 56px; background: #FFF7E3; color: #05102D; border-radius: 3px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 28px; transform: rotate(-1.5deg); box-shadow: 0 2px 0 rgba(0,0,0,0.35);">C</span></span>
+<span style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(30px, 3vw, 40px); line-height: 1.05; color: #FFFFFF;">Penn State's Best Dance Crew</span>
 <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #CDB178;">Learn more <span class="ar" style="display: inline-block;">→</span></span>
-</span>
-<span aria-hidden="true" style="flex: 0 0 118px; border-left: 2px dashed rgba(205,177,120,0.55); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 20px 8px;">
-<span style="font-size: 10px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(255,247,227,0.6); writing-mode: vertical-rl; transform: rotate(180deg);">Admit one</span>
-<span style="font-family: 'Cormorant Garamond', serif; font-size: 34px; line-height: 1; color: #DFCBA7;">PSU</span>
 </span>
 </a>
 </section>
